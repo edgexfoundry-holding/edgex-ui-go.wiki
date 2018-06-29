@@ -1,15 +1,20 @@
 Welcome to the edgex-ui-go wiki!
 
 ## General Task And Notes
-* Front-end
-  1. add the function of all service log show in web
-  2. add the function of notification service in web
-  3. add dashboard page, which show some data ,like the sum of device,device service,etc. by using Baidu Echart. 
-  4. add user last login message, like login time, user name.
-  
-* Back-end
-  1. user register and login auth process.
-  2. persistence database support(mongoDB recommend).
+* 前端（Front-end）
+  0. 添加首页初始化页面。
+  1. 添加Log菜单，集成所有微服务的日志数据，在web页面实时显示。
+  2. 添加notification菜单，集成所有通知信息，在web页面实时显示。
+  3. 添加dashboard 菜单, 使用百度Echarts插件，显示一些统计信息，包括用户数量，设备数量，设备服务数量等信息。
+  4. 添加用户登录信息记录，登录时间和登录用户名。
+  5. 添加百度谷歌地图功能，显示多网关地址信息。
+  6. 优化添加设备时地址的分类信息，主要是消息队里和其他协议两种。
+  7. 其他布局，CSS样式美化。 
+
+* 后端（Back-end）
+  1. 添加用户注册接口，登录逻辑等。
+  2. 持久化数据库支持，暂时选用mongoDB。
+  3. 完善gateway元信息，添加字段，支持地图采集点用于定位。
   
 
 

@@ -12,5 +12,7 @@ make run
 ## 工程结构简介
 
 * cmd/edgex-ui-go目录下为main.go程序入口
+* configs目录为常量信息
+* initial目录为reverse proxy配置信息
 * web/app目录下为后端go代码
 * web/static目录为前端js+html+css代码

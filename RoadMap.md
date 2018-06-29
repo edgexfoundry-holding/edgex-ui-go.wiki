@@ -1,7 +1,7 @@
 Welcome to the edgex-ui-go RoadMap!
 
 ## General Task And Notes
-1. 前端（Front-end）优先级从上往下
+**1. 前端（Front-end）优先级从上往下**
   * 优化添加设备时地址的分类信息，主要是消息队里和其他协议两种。
   * 完善用户登录信息记录，登录时间和登录用户名。
   * 完善其他整体样式布局，CSS样式美化。
@@ -11,13 +11,13 @@ Welcome to the edgex-ui-go RoadMap!
   * 添加百度谷歌地图功能，显示多网关地址信息。
   * 添加首页初始化页面。
   
-2. 后端（Back-end）
+**2. 后端（Back-end）**
   *  持久化数据库支持，暂时选用mongoDB。
   *  添加标准JWT，生成标准token，完善已有登录逻辑。
   *  完善gateway元信息，添加字段，支持地图采集点用于定位。
   *  添加用户注册接口。
 
-3. 其他可选功能
+**3. 其他可选功能**
   * 添加在web页面启动关闭微服务功能
 
   

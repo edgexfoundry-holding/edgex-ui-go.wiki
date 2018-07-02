@@ -1,7 +1,8 @@
 Welcome to the edgex-ui-go home!
 
 ## 如何开始
-* `git clone https://github.com/edgexfoundry-holding/edgex-ui-go.git $GOPATH`
+* `cd $GOPATH`
+* `git clone https://github.com/edgexfoundry-holding/edgex-ui-go.git github.com/edgexfoundry-holding/edgex-ui-go`
 * `cd $GOPATH/src/github.com/edgexfoundry-holding/edgex-ui-go`
 * `glide install`
 * `make build`
